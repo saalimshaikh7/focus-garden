@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f4f1e8" />
+  <meta name="description" content="A gentle focus timer for doing one thing at a time." />
+  <title>Focus Garden — Make room for focus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar"><a class="brand" href="#" aria-label="Focus Garden home"><span class="brand-mark">✳</span> focus garden</a><span class="daily-note"><span class="live-dot"></span> A little progress is still progress</span></header>
+    <section class="layout" aria-label="Focus timer">
+      <div class="timer-column">
+        <p class="eyebrow">YOUR QUIET CORNER</p><h1>Make room<br />for <em>focus.</em></h1>
+        <p class="intro">Choose one thing. Give it your attention.<br class="desktop-break" /> The rest can wait.</p>
+        <div class="timer-card">
+          <div class="mode-tabs" role="tablist" aria-label="Timer mode"><button class="mode-tab active" data-mode="focus" role="tab" aria-selected="true">Focus</button><button class="mode-tab" data-mode="short" role="tab" aria-selected="false">Short break</button><button class="mode-tab" data-mode="long" role="tab" aria-selected="false">Long break</button></div>
+          <div class="clock-wrap"><svg class="progress-ring" viewBox="0 0 260 260" aria-hidden="true"><circle class="ring-track" cx="130" cy="130" r="116" /><circle class="ring-progress" cx="130" cy="130" r="116" /></svg><div class="clock-content"><span class="clock-label" id="mode-label">TIME TO FOCUS</span><time class="clock" id="clock" aria-live="off">25:00</time><span class="clock-hint" id="clock-hint">One thing at a time</span></div></div>
+          <button class="start-button" id="start-button"><span class="button-icon">▶</span><span>Start focus</span></button><button class="reset-button" id="reset-button">Reset timer</button>
+        </div>
+        <div class="session-note"><span class="leaf-icon">✿</span><span id="session-message">Your first session is a fresh start.</span></div>
+      </div>
+      <aside class="garden-column" aria-label="Your focus garden">
+        <div class="garden-heading"><div><p class="eyebrow">GROWING, SLOWLY</p><h2>Your garden</h2></div><span class="day-count" id="day-count">DAY 01</span></div>
+        <p class="garden-copy">Every finished focus session plants a little something.</p>
+        <div class="garden-scene" id="garden-scene" aria-label="A quiet garden with one seedling"><div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div><div class="hill hill-back"></div><div class="hill hill-front"></div><div class="garden-ground"></div>
+          <div class="plant plant-one"><span class="stem"></span><span class="leaf left"></span><span class="leaf right"></span><span class="flower">✿</span></div><div class="plant plant-two"><span class="stem"></span><span class="leaf left"></span><span class="leaf right"></span><span class="flower">✿</span></div><div class="plant plant-three"><span class="stem"></span><span class="leaf left"></span><span class="leaf right"></span><span class="flower">✿</span></div><div class="plant plant-four"><span class="stem"></span><span class="leaf left"></span><span class="leaf right"></span><span class="flower">✿</span></div><div class="plant plant-five"><span class="stem"></span><span class="leaf left"></span><span class="leaf right"></span><span class="flower">✿</span></div><span class="sparkle sparkle-one">✦</span><span class="sparkle sparkle-two">✧</span><span class="sparkle sparkle-three">✦</span></div>
+        <div class="garden-footer"><span><span class="legend-dot"></span><b id="session-count">0</b> sessions planted</span><span class="streak"><span>✦</span> <b id="streak-count">0</b> day streak</span></div>
+        <div class="tip-card"><span class="tip-icon">☼</span><p><strong>A gentle reminder</strong><br />You don’t have to do it all. Just begin.</p></div>
+      </aside>
+    </section><footer class="footer"><span>Made for the work that matters to you.</span><span>Take a breath. You’re right on time.</span></footer>
+  </main><script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+  <rect width="1200" height="680" rx="30" fill="#f4f1e8"/>
+  <text x="70" y="76" fill="#526c56" font-family="Arial,sans-serif" font-size="23" font-weight="700">✳  focus garden</text>
+  <text x="78" y="167" fill="#829080" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">YOUR QUIET CORNER</text>
+  <text x="78" y="235" fill="#28352e" font-family="Georgia,serif" font-size="56">Make room</text>
+  <text x="78" y="296" fill="#526c56" font-family="Georgia,serif" font-size="56" font-style="italic">for focus.</text>
+  <text x="78" y="339" fill="#778078" font-family="Arial,sans-serif" font-size="17">Choose one thing. Give it your attention.</text>
+  <rect x="70" y="375" width="495" height="240" rx="26" fill="#fbfaf5"/>
+  <rect x="111" y="397" width="413" height="36" rx="18" fill="#f1f0e8"/>
+  <rect x="119" y="401" width="130" height="28" rx="14" fill="#fff"/>
+  <text x="152" y="420" fill="#405845" font-family="Arial,sans-serif" font-size="13">Focus</text>
+  <text x="280" y="420" fill="#838b80" font-family="Arial,sans-serif" font-size="13">Short break</text>
+  <text x="423" y="420" fill="#838b80" font-family="Arial,sans-serif" font-size="13">Long break</text>
+  <circle cx="317" cy="520" r="70" fill="none" stroke="#e9e7de" stroke-width="5"/>
+  <circle cx="317" cy="520" r="70" fill="none" stroke="#526c56" stroke-width="5" stroke-linecap="round" stroke-dasharray="380 440" transform="rotate(-90 317 520)"/>
+  <text x="276" y="493" fill="#92998e" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">TIME TO FOCUS</text>
+  <text x="256" y="539" fill="#28352e" font-family="Georgia,serif" font-size="46">25:00</text>
+  <rect x="237" y="562" width="160" height="41" rx="12" fill="#526c56"/>
+  <text x="270" y="588" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700">▶  Start focus</text>
+  <text x="672" y="167" fill="#829080" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">GROWING, SLOWLY</text>
+  <text x="672" y="211" fill="#28352e" font-family="Georgia,serif" font-size="38">Your garden</text>
+  <rect x="660" y="238" width="465" height="305" rx="24" fill="#e6eddf"/>
+  <circle cx="1043" cy="291" r="27" fill="#f3d89f"/>
+  <path d="M660 430 Q820 350 956 419 T1125 407 V543 H660Z" fill="#c8d8bd"/>
+  <path d="M660 464 Q825 400 938 457 T1125 443 V543 H660Z" fill="#aabea3"/>
+  <rect x="660" y="482" width="465" height="61" fill="#879d7d"/>
+  <g stroke="#55785c" stroke-width="5" stroke-linecap="round"><path d="M763 500v-57M848 500v-74M936 500v-94M1021 500v-64"/></g>
+  <g fill="#789b72"><ellipse cx="753" cy="465" rx="15" ry="8" transform="rotate(25 753 465)"/><ellipse cx="773" cy="456" rx="15" ry="8" transform="rotate(-25 773 456)"/><ellipse cx="838" cy="451" rx="15" ry="8" transform="rotate(25 838 451)"/><ellipse cx="858" cy="442" rx="15" ry="8" transform="rotate(-25 858 442)"/><ellipse cx="926" cy="431" rx="15" ry="8" transform="rotate(25 926 431)"/><ellipse cx="946" cy="422" rx="15" ry="8" transform="rotate(-25 946 422)"/><ellipse cx="1011" cy="459" rx="15" ry="8" transform="rotate(25 1011 459)"/><ellipse cx="1031" cy="450" rx="15" ry="8" transform="rotate(-25 1031 450)"/></g>
+  <g fill="#e7a47e"><text x="750" y="447" font-size="22">✿</text><text x="835" y="433" font-size="22">✿</text><text x="923" y="411" font-size="22">✿</text><text x="1008" y="447" font-size="22">✿</text></g>
+  <text x="665" y="584" fill="#818b80" font-family="Arial,sans-serif" font-size="14">●  3 sessions planted</text>
+  <text x="943" y="584" fill="#818b80" font-family="Arial,sans-serif" font-size="14">✦  2 day streak</text>
+  <rect x="660" y="610" width="465" height="1" fill="#e2e1d7"/>
+  <text x="70" y="650" fill="#a0a398" font-family="Arial,sans-serif" font-size="12">Made for the work that matters to you.</text>
+</svg>
